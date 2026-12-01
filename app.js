@@ -130,7 +130,6 @@
       badge: 'TELEMETRY // NZTA',
       description: 'New Zealand Offline Pothole Radar Detector, Left-Lane Vector Tracker & 67 Council / Waka Kotahi Export Suite.',
       tags: ['Offline-First', 'GPS Vector', 'GeoJSON'],
-      url: 'https://github.com/mrmegatronix/Rim-Reaper-NZ',
     },
     {
       name: '_vetoid',
@@ -138,7 +137,6 @@
       badge: 'SOFTWARE // MOBILE',
       description: 'Modern Aotearoa NZ mobile-first TypeScript application engineered for speed and clean UX.',
       tags: ['TypeScript', 'Mobile UI', 'PWA'],
-      url: 'https://github.com/mrmegatronix/_vetoid',
     },
     {
       name: '_CATCHA-NZ',
@@ -146,7 +144,6 @@
       badge: 'INTERACTIVE // WEB',
       description: 'Interactive New Zealand web platform built with strict TypeScript architecture and reactive state.',
       tags: ['TypeScript', 'Interactive', 'Aotearoa'],
-      url: 'https://github.com/mrmegatronix/_CATCHA-NZ',
     },
     {
       name: '_ct-MATRIX',
@@ -154,7 +151,6 @@
       badge: 'SIGNAGE // 1080P',
       description: 'High-impact 1080p digital signage matrix engine with real-time remote control and multi-module slideshows.',
       tags: ['Digital Signage', '60fps', 'Kiosk'],
-      url: 'https://github.com/mrmegatronix/_ct-MATRIX',
     },
     {
       name: '_NIBBLES',
@@ -162,7 +158,6 @@
       badge: 'ARCADE // CANVAS',
       description: 'Precision-engineered retro arcade experience rendered with crisp hardware-accelerated motion.',
       tags: ['Canvas', 'TypeScript', 'Game Loop'],
-      url: 'https://github.com/mrmegatronix/_NIBBLES',
     },
     {
       name: 'WIN-DISK-CLEANER',
@@ -170,7 +165,6 @@
       badge: 'SYSTEMS // CLI',
       description: 'Windows 11 Safe System Disk Cleanup, Driver Backup, Quarantine, Repair & Reporting Utility.',
       tags: ['PowerShell', 'Win11', 'Automation'],
-      url: 'https://github.com/mrmegatronix/WIN-DISK-CLEANER',
     },
   ];
 
@@ -193,10 +187,7 @@
           <div class="project-tags">
             ${p.tags.map((t) => `<span class="mini-tag">${t}</span>`).join('')}
           </div>
-          <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-link">
-            <span>Repo</span>
-            <span>↗</span>
-          </a>
+          <span class="project-link">SHIPPED</span>
         </div>
       </article>`
       )
