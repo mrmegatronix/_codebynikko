@@ -128,7 +128,7 @@
       name: 'Rim-Reaper-NZ',
       language: 'JavaScript',
       badge: 'TELEMETRY // NZTA',
-      description: 'New Zealand Offline Pothole Radar Detector, Left-Lane Vector Tracker & 67 Council / Waka Kotahi Export Suite.',
+      description: 'New Zealand Offline Pothole Radar Detector, Left-Lane Vector Tracker & GeoJSON Export Suite.',
       tags: ['Offline-First', 'GPS Vector', 'GeoJSON'],
     },
     {
